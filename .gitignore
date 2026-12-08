@@ -25,3 +25,9 @@ wandb/
 reports/
 
 .idea/
+
+# Generated local experiment artifacts
+exp002_gpu_telemetry.csv
+exp002_results.json
+exp004_human_review.csv
+exp004_review_key.json
